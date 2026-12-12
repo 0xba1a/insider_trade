@@ -43,15 +43,15 @@ Everything below is updated automatically every weekday by GitHub Actions. You d
 
 | # | Δ | Ticker | Company | Score | $ Bought | % MCap | ΔOwn | Insiders | Roles | Buy days | Last buy | Chg |
 |--:|:-:|---|---|--:|--:|--:|--:|--:|---|--:|---|--:|
-| 1 | ▲1 | [FLNA](https://0xba1a.github.io/insider_trade/#FLNA) | FILANA THERAPEUTICS, INC. | 93.4 | $884.7K | 2.29% | 100% | 4 | CEO, CFO, Officer, Dir | 12 | 2026-11-30 | 21% |
+| 1 | ▲1 | [FLNA](https://0xba1a.github.io/insider_trade/#FLNA) | FILANA THERAPEUTICS, INC. | 93.4 | $884.7K | 2.29% | 100% | 4 | CEO, CFO, Officer, Dir | 12 | 2026-11-30 | 22% |
 | 2 | ▲1 | [RMIX](https://0xba1a.github.io/insider_trade/#RMIX) | Suncrete, Inc. | 92.0 | $2.1M | 0.63% | 88% | 8 | CEO, CFO, Officer, 5 Dir | 5 | 2026-12-01 | -2% |
 | 3 | ▲1 | [BORR](https://0xba1a.github.io/insider_trade/#BORR) | Borr Drilling Ltd | 91.6 | $86.1M | 6.33% | 59% | 3 | CEO, Officer, Dir | 13 | 2026-11-27 | 10% |
 | 4 | ▲1 | [DTI](https://0xba1a.github.io/insider_trade/#DTI) | Drilling Tools International Cor | 91.3 | $896.2K | 1.55% | 42% | 8 | 2 CEO, CFO, Officer, 4 Dir | 11 | 2026-11-25 | -1% |
 | 5 | ▲1 | [BPRE](https://0xba1a.github.io/insider_trade/#BPRE) | Bluerock Private Real Estate Fun | 90.8 | $43.7M | - | 97% | 3 | CEO, 2 Dir | 32 | 2026-11-24 | -11% |
 | 6 | ▲1 | [GME](https://0xba1a.github.io/insider_trade/#GME) | GameStop Corp. | 90.8 | $99.2M | 0.95% | 42% | 5 | CEO, 4 Dir | 8 | 2026-10-13 | -11% |
-| 7 | ▼6 | [GPUS](https://0xba1a.github.io/insider_trade/#GPUS) | Hyperscale Data, Inc. | 90.7 | $5.3M | 34.82% | 100% | 2 | CEO, Officer | 16 | 2026-09-30 | -70% |
+| 7 | ▼6 | [GPUS](https://0xba1a.github.io/insider_trade/#GPUS) | Hyperscale Data, Inc. | 90.7 | $5.3M | 33.90% | 100% | 2 | CEO, Officer | 16 | 2026-09-30 | -69% |
 | 8 | – | [TMS](https://0xba1a.github.io/insider_trade/#TMS) | Teamshares Inc | 90.6 | $1.8M | 0.73% | 56% | 4 | 2 CEO, Officer, Dir | 7 | 2026-11-30 | -20% |
-| 9 | – | [UPBD](https://0xba1a.github.io/insider_trade/#UPBD) | UPBOUND GROUP, INC. | 89.6 | $2.3M | 0.12% | 64% | 10 | CEO, CFO, 3 Officer, 5 Dir | 7 | 2026-11-18 | 35% |
+| 9 | – | [UPBD](https://0xba1a.github.io/insider_trade/#UPBD) | UPBOUND GROUP, INC. | 89.7 | $2.3M | 0.12% | 64% | 10 | CEO, CFO, 3 Officer, 5 Dir | 7 | 2026-11-18 | 35% |
 | 10 | – | [ALP](https://0xba1a.github.io/insider_trade/#ALP) | Alpha Compute Corp | 89.5 | $314.6K | 0.58% | 100% | 4 | CEO, CFO, 2 Officer | 7 | 2026-10-07 | -47% |
 | 11 | ▲2 💵 | [NTHI](https://0xba1a.github.io/insider_trade/#NTHI) | NEONC TECHNOLOGIES HOLDINGS, INC | 89.3 | $1.3M | 1.34% | 37% | 3 | 2 CEO, CFO | 11 | 2026-12-04 | -8% |
 | 12 | ▼1 | [GLXY](https://0xba1a.github.io/insider_trade/#GLXY) | Galaxy Digital Inc. | 89.1 | $16.3M | 0.93% | 48% | 3 | CEO, CFO, Dir | 7 | 2026-11-25 | -26% |
