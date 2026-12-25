@@ -36,36 +36,36 @@ Everything below is updated automatically every weekday by GitHub Actions. You d
 
 | # | Δ | Ticker | Company | Score | $ Bought | % MCap | ΔOwn | Insiders | Roles | Buy days | Last buy | Chg |
 |--:|:-:|---|---|--:|--:|--:|--:|--:|---|--:|---|--:|
-| 1 | – | [BORR](https://0xba1a.github.io/insider_trade/#BORR) | Borr Drilling Ltd | 94.4 | $84.8M | 5.59% | 92% | 4 | CFO, 2 Officer, Dir | 14 | 2026-12-21 | 25% |
-| 2 | – | [FLNA](https://0xba1a.github.io/insider_trade/#FLNA) | FILANA THERAPEUTICS, INC. | 93.3 | $884.7K | 3.09% | 100% | 4 | CEO, CFO, Officer, Dir | 12 | 2026-11-30 | -10% |
-| 3 | – | [RMIX](https://0xba1a.github.io/insider_trade/#RMIX) | Suncrete, Inc. | 91.5 | $2.1M | 0.61% | 88% | 8 | CEO, CFO, Officer, 5 Dir | 5 | 2026-12-01 | 1% |
-| 4 | – | [DTI](https://0xba1a.github.io/insider_trade/#DTI) | Drilling Tools International Cor | 91.0 | $896.2K | 1.64% | 42% | 8 | 2 CEO, CFO, Officer, 4 Dir | 11 | 2026-11-25 | -6% |
-| 5 | – | [TMS](https://0xba1a.github.io/insider_trade/#TMS) | Teamshares Inc | 90.9 | $2.0M | 0.99% | 57% | 4 | 2 CEO, Officer, Dir | 9 | 2026-12-07 | -37% |
-| 6 | – | [OPAL](https://0xba1a.github.io/insider_trade/#OPAL) | OPAL Fuels Inc. | 90.3 | $598.5K | 2.47% | 39% | 7 | CEO, 2 Officer, 4 Dir | 15 | 2026-12-14 | -22% |
+| 1 | – | [BORR](https://0xba1a.github.io/insider_trade/#BORR) | Borr Drilling Ltd | 94.4 | $84.8M | 5.72% | 92% | 4 | CFO, 2 Officer, Dir | 14 | 2026-12-21 | 22% |
+| 2 | – | [FLNA](https://0xba1a.github.io/insider_trade/#FLNA) | FILANA THERAPEUTICS, INC. | 93.3 | $884.7K | 2.93% | 100% | 4 | CEO, CFO, Officer, Dir | 12 | 2026-11-30 | -5% |
+| 3 | – | [RMIX](https://0xba1a.github.io/insider_trade/#RMIX) | Suncrete, Inc. | 91.3 | $2.1M | 0.60% | 88% | 8 | CEO, CFO, Officer, 5 Dir | 5 | 2026-12-01 | 3% |
+| 4 | – | [DTI](https://0xba1a.github.io/insider_trade/#DTI) | Drilling Tools International Cor | 91.0 | $896.2K | 1.69% | 42% | 8 | 2 CEO, CFO, Officer, 4 Dir | 11 | 2026-11-25 | -9% |
+| 5 | – | [TMS](https://0xba1a.github.io/insider_trade/#TMS) | Teamshares Inc | 90.9 | $2.0M | 0.92% | 57% | 4 | 2 CEO, Officer, Dir | 9 | 2026-12-07 | -32% |
+| 6 | – | [OPAL](https://0xba1a.github.io/insider_trade/#OPAL) | OPAL Fuels Inc. | 90.3 | $598.5K | 2.53% | 39% | 7 | CEO, 2 Officer, 4 Dir | 15 | 2026-12-14 | -23% |
 | 7 | – 💵 | [BPRE](https://0xba1a.github.io/insider_trade/#BPRE) | Bluerock Private Real Estate Fun | 90.1 | $51.5M | - | 79% | 3 | CEO, 2 Dir | 40 | 2026-12-23 | -8% |
-| 8 | – | [ATCH](https://0xba1a.github.io/insider_trade/#ATCH) | AtlasClear Holdings, Inc. | 89.4 | $663.2K | 9.93% | 64% | 5 | CEO, CFO, Officer, 2 Dir | 3 | 2026-12-04 | -32% |
-| 9 | ▲1 | [GLXY](https://0xba1a.github.io/insider_trade/#GLXY) | Galaxy Digital Inc. | 89.0 | $20.3M | 1.07% | 48% | 3 | CEO, CFO, Dir | 8 | 2026-12-08 | -17% |
-| 10 | ▲1 | [AGMB](https://0xba1a.github.io/insider_trade/#AGMB) | AgomAb Therapeutics NV | 88.9 | $676.0K | 0.36% | 100% | 3 | CEO, CFO, Dir | 10 | 2026-12-11 | -26% |
+| 8 | – | [ATCH](https://0xba1a.github.io/insider_trade/#ATCH) | AtlasClear Holdings, Inc. | 89.3 | $663.2K | 10.40% | 64% | 5 | CEO, CFO, Officer, 2 Dir | 3 | 2026-12-04 | -35% |
+| 9 | ▲2 | [AGMB](https://0xba1a.github.io/insider_trade/#AGMB) | AgomAb Therapeutics NV | 88.9 | $676.0K | 0.37% | 100% | 3 | CEO, CFO, Dir | 10 | 2026-12-11 | -27% |
+| 10 | – | [GLXY](https://0xba1a.github.io/insider_trade/#GLXY) | Galaxy Digital Inc. | 88.9 | $20.3M | 0.99% | 48% | 3 | CEO, CFO, Dir | 8 | 2026-12-08 | -10% |
 | 11 | ▼2 | [BHR](https://0xba1a.github.io/insider_trade/#BHR)\* | Braemar Hotels & Resorts Inc. | 88.9 | $573.9K | - | 93% | 5 | CEO, CFO, Officer, 2 Dir | 6 | 2026-12-15 | - |
-| 12 | – | [UPBD](https://0xba1a.github.io/insider_trade/#UPBD) | UPBOUND GROUP, INC. | 88.8 | $2.3M | 0.13% | 64% | 10 | CEO, CFO, 3 Officer, 5 Dir | 7 | 2026-11-18 | 28% |
-| 13 | ▲10 💵 | [JUSH](https://0xba1a.github.io/insider_trade/#JUSH) | Jushi Holdings Inc. | 88.5 | $10.3M | 21.85% | 57% | 3 | 2 CEO, CFO | 4 | 2026-12-23 | -42% |
-| 14 | ▼1 | [WVVI](https://0xba1a.github.io/insider_trade/#WVVI) | WILLAMETTE VALLEY VINEYARDS INC | 88.2 | $157.7K | 1.68% | 59% | 5 | 2 CEO, CFO, 2 Dir | 16 | 2026-12-15 | 6% |
-| 15 | ▼1 | [PRFX](https://0xba1a.github.io/insider_trade/#PRFX) | PRF Technologies Ltd. | 88.1 | $215.4K | 20.26% | 100% | 3 | CEO, Officer, Dir | 11 | 2026-12-15 | 34% |
+| 12 | – | [UPBD](https://0xba1a.github.io/insider_trade/#UPBD) | UPBOUND GROUP, INC. | 88.8 | $2.3M | 0.13% | 64% | 10 | CEO, CFO, 3 Officer, 5 Dir | 7 | 2026-11-18 | 31% |
+| 13 | ▲10 💵 | [JUSH](https://0xba1a.github.io/insider_trade/#JUSH) | Jushi Holdings Inc. | 88.5 | $10.3M | 23.01% | 57% | 3 | 2 CEO, CFO | 4 | 2026-12-23 | -45% |
+| 14 | ▼1 | [WVVI](https://0xba1a.github.io/insider_trade/#WVVI) | WILLAMETTE VALLEY VINEYARDS INC | 88.2 | $157.7K | 1.75% | 59% | 5 | 2 CEO, CFO, 2 Dir | 16 | 2026-12-15 | 2% |
+| 15 | ▼1 | [PRFX](https://0xba1a.github.io/insider_trade/#PRFX) | PRF Technologies Ltd. | 88.1 | $215.4K | 18.79% | 100% | 3 | CEO, Officer, Dir | 11 | 2026-12-15 | 45% |
 | 16 | ▼1 | [RAPP](https://0xba1a.github.io/insider_trade/#RAPP) | Rapport Therapeutics, Inc. | 87.8 | $22.0M | 1.63% | 76% | 7 | CFO, 6 Dir | 4 | 2026-10-28 | 7% |
-| 17 | ▼1 | [PRE](https://0xba1a.github.io/insider_trade/#PRE) | Prenetics Global Ltd | 87.1 | $1.3M | 0.87% | 56% | 3 | CEO, 2 CFO | 3 | 2026-11-24 | -13% |
-| 18 | ▼1 | [KOD](https://0xba1a.github.io/insider_trade/#KOD) | Kodiak Sciences Inc. | 87.0 | $345.1M | 4.62% | 54% | 4 | 4 Dir | 5 | 2026-12-18 | 15% |
-| 19 | – | [CVV](https://0xba1a.github.io/insider_trade/#CVV) | CVD EQUIPMENT CORP | 86.7 | $900.1K | 2.75% | 72% | 3 | CEO, CFO, Dir | 4 | 2026-12-08 | 8% |
-| 20 | ▼2 | [NPB](https://0xba1a.github.io/insider_trade/#NPB) | NORTHPOINTE BANCSHARES INC | 86.6 | $1.8M | 0.39% | 81% | 5 | CEO, Officer, 3 Dir | 4 | 2026-12-15 | -12% |
-| 21 | ▼1 | [FUN](https://0xba1a.github.io/insider_trade/#FUN) | Six Flags Entertainment Corporat | 86.5 | $40.9M | 4.44% | 30% | 3 | 2 Officer, Dir | 16 | 2026-12-04 | -18% |
-| 22 | ▼1 | [PAM](https://0xba1a.github.io/insider_trade/#PAM) | Pampa Energy Inc. | 86.3 | $69.1M | 0.07% | 32% | 4 | CFO, 2 Officer, Dir | 18 | 2026-12-08 | 142% |
-| 23 | ▲1 | [TROX](https://0xba1a.github.io/insider_trade/#TROX) | Tronox Holdings plc | 85.8 | $615.3K | 0.21% | 44% | 5 | CEO, CFO, Officer, 2 Dir | 7 | 2026-12-18 | 3% |
-| 24 | ▲6 💵 | [BRNX](https://0xba1a.github.io/insider_trade/#BRNX) | BRENX LTD. | 85.4 | $48.9K | 8.81% | 100% | 4 | CEO, CFO, 2 Officer | 4 | 2026-12-23 | -16% |
-| 25 | ▼3 | [GPUS](https://0xba1a.github.io/insider_trade/#GPUS) | Hyperscale Data, Inc. | 85.3 | $5.2M | 42.17% | 83% | 2 | CEO, Officer | 4 | 2026-09-30 | -76% |
-| 26 | ▼1 | [HPP](https://0xba1a.github.io/insider_trade/#HPP) | Hudson Pacific Properties, Inc. | 85.2 | $1.1M | 0.25% | 55% | 3 | 2 CEO, Dir | 6 | 2026-11-20 | -12% |
+| 17 | ▼1 | [PRE](https://0xba1a.github.io/insider_trade/#PRE) | Prenetics Global Ltd | 87.1 | $1.3M | 0.85% | 56% | 3 | CEO, 2 CFO | 3 | 2026-11-24 | -12% |
+| 18 | ▼1 | [KOD](https://0xba1a.github.io/insider_trade/#KOD) | Kodiak Sciences Inc. | 87.0 | $345.1M | 4.63% | 54% | 4 | 4 Dir | 5 | 2026-12-18 | 15% |
+| 19 | – | [CVV](https://0xba1a.github.io/insider_trade/#CVV) | CVD EQUIPMENT CORP | 86.7 | $900.1K | 2.78% | 72% | 3 | CEO, CFO, Dir | 4 | 2026-12-08 | 6% |
+| 20 | ▼2 | [NPB](https://0xba1a.github.io/insider_trade/#NPB) | NORTHPOINTE BANCSHARES INC | 86.6 | $1.8M | 0.39% | 81% | 5 | CEO, Officer, 3 Dir | 4 | 2026-12-15 | -11% |
+| 21 | ▼1 | [FUN](https://0xba1a.github.io/insider_trade/#FUN) | Six Flags Entertainment Corporat | 86.5 | $40.9M | 4.17% | 30% | 3 | 2 Officer, Dir | 16 | 2026-12-04 | -13% |
+| 22 | ▼1 | [PAM](https://0xba1a.github.io/insider_trade/#PAM) | Pampa Energy Inc. | 86.3 | $69.1M | 0.07% | 32% | 4 | CFO, 2 Officer, Dir | 18 | 2026-12-08 | 143% |
+| 23 | ▲1 | [TROX](https://0xba1a.github.io/insider_trade/#TROX) | Tronox Holdings plc | 85.8 | $615.3K | 0.21% | 44% | 5 | CEO, CFO, Officer, 2 Dir | 7 | 2026-12-18 | 4% |
+| 24 | ▲6 💵 | [BRNX](https://0xba1a.github.io/insider_trade/#BRNX) | BRENX LTD. | 85.4 | $48.9K | 8.88% | 100% | 4 | CEO, CFO, 2 Officer | 4 | 2026-12-23 | -17% |
+| 25 | ▼3 | [GPUS](https://0xba1a.github.io/insider_trade/#GPUS) | Hyperscale Data, Inc. | 85.3 | $5.2M | 35.68% | 83% | 2 | CEO, Officer | 4 | 2026-09-30 | -72% |
+| 26 | ▼1 | [HPP](https://0xba1a.github.io/insider_trade/#HPP) | Hudson Pacific Properties, Inc. | 85.2 | $1.1M | 0.25% | 55% | 3 | 2 CEO, Dir | 6 | 2026-11-20 | -11% |
 | 27 | ▼1 💵 | [TSM](https://0xba1a.github.io/insider_trade/#TSM)\* | TAIWAN SEMICONDUCTOR MANUFACTURI | 85.0 | $1.7M | - | 41% | 32 | CEO, CFO, 28 Officer, 2 Dir | 9 | 2026-12-22 | - |
-| 28 | ▼1 | [PED](https://0xba1a.github.io/insider_trade/#PED) | PEDEVCO CORP | 84.6 | $2.3M | 1.55% | 16% | 4 | 2 CEO, 2 Dir | 5 | 2026-12-02 | -12% |
+| 28 | ▼1 | [PED](https://0xba1a.github.io/insider_trade/#PED) | PEDEVCO CORP | 84.7 | $2.3M | 1.67% | 16% | 4 | 2 CEO, 2 Dir | 5 | 2026-12-02 | -18% |
 | 29 | ▼1 | [FLG](https://0xba1a.github.io/insider_trade/#FLG) | FLAGSTAR BANK, NATIONAL ASSOCIAT | 84.6 | $50.7M | 1.34% | 7% | 4 | CEO, CFO, 2 Dir | 6 | 2026-12-15 | 3% |
-| 30 | ▼1 | [FUL](https://0xba1a.github.io/insider_trade/#FUL) | FULLER H B CO | 84.5 | $1.1M | 0.05% | 89% | 9 | Officer, 8 Dir | 5 | 2026-10-16 | -8% |
+| 30 | ▼1 | [FUL](https://0xba1a.github.io/insider_trade/#FUL) | FULLER H B CO | 84.5 | $1.1M | 0.05% | 89% | 9 | Officer, 8 Dir | 5 | 2026-10-16 | -7% |
 
 <sub>Δ = rank change since the previous filing day (🆕 newly ranked, ⬆️ entered the top 30 from #N, 💵 new purchases filed). ΔOwn = average increase in each insider's holdings (capped at 100%). Chg = latest price vs. average buy price. \* = filing prices aren't in the quote's currency/terms (ADR, foreign currency), so % MCap and Chg are hidden.</sub>
 <!-- insider-report:end -->
